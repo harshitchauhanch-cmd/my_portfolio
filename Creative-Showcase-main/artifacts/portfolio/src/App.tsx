@@ -9,6 +9,7 @@ import { Hero } from './components/Hero';
 import { About } from './components/About';
 import { Skills } from './components/Skills';
 import { Work } from './components/Work';
+import { Reels } from './components/Reels';
 import { Contact } from './components/Contact';
 
 const queryClient = new QueryClient();
@@ -22,6 +23,7 @@ function Home() {
         <About />
         <Skills />
         <Work />
+        <Reels />
       </main>
       <Contact />
     </div>
