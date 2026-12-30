@@ -1,0 +1,1 @@
+- [Design subagent Tailwind v3/v4 mismatch](design-subagent-tailwind-v4.md) — subagent rewrote scaffold's index.css with Tailwind v3 syntax, breaking build; know the fix pattern.
